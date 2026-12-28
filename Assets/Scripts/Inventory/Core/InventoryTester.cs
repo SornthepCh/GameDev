@@ -10,7 +10,6 @@ public class InventoryTester : MonoBehaviour
     private void TestAddItems()
     {
         int remaining = inventory.AddItem(testItem, 70);
-        FindAnyObjectByType<InventoryUI>().RefreshInventory();
         Debug.Log("Remaining Items: " + remaining);
 
         InventorySlot[] slots = inventory.Slots;
