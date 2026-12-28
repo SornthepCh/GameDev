@@ -1,0 +1,1070 @@
+fileFormatVersion: 2
+guid: 9cc800a46e72f064cb7b4e7c76f2cd29
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1660979204505287405
+    second: Skelaton_0
+  - first:
+      213: -3422238885296469696
+    second: Skelaton_1
+  - first:
+      213: -6693403659709016386
+    second: Skelaton_2
+  - first:
+      213: -8642311144997771221
+    second: Skelaton_3
+  - first:
+      213: -4379941105677418225
+    second: Skelaton_4
+  - first:
+      213: -5097567095639680537
+    second: Skelaton_5
+  - first:
+      213: -9005688649926064200
+    second: Skelaton_6
+  - first:
+      213: 9163435794985955123
+    second: Skelaton_7
+  - first:
+      213: 3073881200314456859
+    second: Skelaton_8
+  - first:
+      213: 8887497816294287640
+    second: Skelaton_9
+  - first:
+      213: 5472863509341448282
+    second: Skelaton_10
+  - first:
+      213: -8682210185803297422
+    second: Skelaton_11
+  - first:
+      213: 3645431537087195902
+    second: Skelaton_12
+  - first:
+      213: -1515284124145918149
+    second: Skelaton_13
+  - first:
+      213: -8880898092522557708
+    second: Skelaton_14
+  - first:
+      213: -8974927030157556448
+    second: Skelaton_15
+  - first:
+      213: 8562526740896593218
+    second: Skelaton_16
+  - first:
+      213: 7248241600080272608
+    second: Skelaton_17
+  - first:
+      213: -949091305457470088
+    second: Skelaton_18
+  - first:
+      213: 2914662476571595464
+    second: Skelaton_19
+  - first:
+      213: 4955407825558028987
+    second: Skelaton_20
+  - first:
+      213: -9104675428199400960
+    second: Skelaton_21
+  - first:
+      213: -1648936782079663185
+    second: Skelaton_22
+  - first:
+      213: -7584838523780671342
+    second: Skelaton_23
+  - first:
+      213: -5346801211972367700
+    second: Skelaton_24
+  - first:
+      213: -8509794214818645920
+    second: Skelaton_25
+  - first:
+      213: -4134684431491646695
+    second: Skelaton_26
+  - first:
+      213: 529509975616668075
+    second: Skelaton_27
+  - first:
+      213: 2980933680164002132
+    second: Skelaton_28
+  - first:
+      213: -3824489848167893384
+    second: Skelaton_29
+  - first:
+      213: -9191357796816677715
+    second: Skelaton_30
+  - first:
+      213: -2189113717055927130
+    second: Skelaton_31
+  - first:
+      213: -5829687469296311898
+    second: Skelaton_32
+  - first:
+      213: -7082295678828541988
+    second: Skelaton_33
+  - first:
+      213: 3085666986840521457
+    second: Skelaton_34
+  - first:
+      213: -7117341139126204763
+    second: Skelaton_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skelaton_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 837
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea39d749cbfc0710800000000000000
+      internalID: 1660979204505287405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_1
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 837
+        width: 183
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce38774cbd61b9d4eacdfa2360a73216
+      internalID: -3422238885296469696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_2
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 837
+        width: 174
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faf9fe56b76e0214aa442789ff4b2a27
+      internalID: -6693403659709016386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_3
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 835
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d852d5b7505765469f83090ff7f3194
+      internalID: -8642311144997771221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_4
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 836
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fad2319854bad442a7cd217f439a7f0
+      internalID: -4379941105677418225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_5
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 839
+        width: 180
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58a87e9db1dd81b4eaa4fe3908e6251c
+      internalID: -5097567095639680537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_6
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 644
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c8e40e86ec079647a15122c5fdf79d6
+      internalID: -9005688649926064200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_7
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 649
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c58958744e8fa540b9443e3a3026a25
+      internalID: 9163435794985955123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_8
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 645
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874460b2c8b9ae04ba23975d2a4ea3b0
+      internalID: 3073881200314456859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_9
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 647
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a1efbec86b6b547bc9cd88028f3e66
+      internalID: 8887497816294287640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_10
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 646
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e79a9d017df5fb4785c29e2fc78b206
+      internalID: 5472863509341448282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_11
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 645
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74cc4dc811f2b8d4f80110d67fca082a
+      internalID: -8682210185803297422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_12
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 455
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e0af322eaf81a842b2da809d678073b
+      internalID: 3645431537087195902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_13
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 454
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed67273b1cd8adf498f935517aed6f5b
+      internalID: -1515284124145918149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_14
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 454
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 293e56a90f054e44694bd7391f19b089
+      internalID: -8880898092522557708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_15
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 455
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1c02949994f184e8f2104df1c0a745
+      internalID: -8974927030157556448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_16
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 453
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0af97c2c8761f47b011217cfaab837
+      internalID: 8562526740896593218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_17
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 455
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48425cb464cfe10439141d5fbd8361cf
+      internalID: 7248241600080272608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_18
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 273
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e17f6140d527b4ab8dec1b02e47bce
+      internalID: -949091305457470088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_19
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 269
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaa98a940a866a243a03ce54ac4c715d
+      internalID: 2914662476571595464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_20
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 267
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4ebcff7fddb3fe46b882245d69fa236
+      internalID: 4955407825558028987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_21
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 269
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d917790eec32ff4cbd1a9792d2cc8c7
+      internalID: -9104675428199400960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_22
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 268
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca00a6e1bd467ba4fb639377dd74fa9e
+      internalID: -1648936782079663185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_23
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 266
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f3ac122b97e105458c6eb46ec3219ca
+      internalID: -7584838523780671342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_24
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 90
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec0f4f95b245efa4094e348d3fb427ac
+      internalID: -5346801211972367700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_25
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 97
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f29511f4786f94f95907c4a9a4b4d8
+      internalID: -8509794214818645920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_26
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 101
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39bceea8a834b1b479969f398c1c6866
+      internalID: -4134684431491646695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_27
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 100
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd1bb54a89bb50b45a3d866fb0f8acb2
+      internalID: 529509975616668075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_28
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 104
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82e6233f7efd304db69e933dc079c54
+      internalID: 2980933680164002132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_29
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 101
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6230f61a303e08459ea80cbc8e99b38
+      internalID: -3824489848167893384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_30
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 21
+        width: 162
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed13980ce929494e863cbb9c86c2692
+      internalID: -9191357796816677715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_31
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 19
+        width: 162
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bddd625c29154a4e92cb1d69154dc29
+      internalID: -2189113717055927130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_32
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 18
+        width: 162
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 180d677a7493201499143aadc37f05e2
+      internalID: -5829687469296311898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_33
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 18
+        width: 162
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b186adef0b8b64ea74696a43544b45
+      internalID: -7082295678828541988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_34
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 19
+        width: 162
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b228357f4bcebe447b0571ea259cb9fa
+      internalID: 3085666986840521457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skelaton_35
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 17
+        width: 162
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e4811185c3dec45a0b273e01abb3f3
+      internalID: -7117341139126204763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d014b1a04c44b3649a5ca890daad9de6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":6.0},"gridSpriteSize":{"x":256.0,"y":170.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Skelaton_0: 1660979204505287405
+      Skelaton_1: -3422238885296469696
+      Skelaton_10: 5472863509341448282
+      Skelaton_11: -8682210185803297422
+      Skelaton_12: 3645431537087195902
+      Skelaton_13: -1515284124145918149
+      Skelaton_14: -8880898092522557708
+      Skelaton_15: -8974927030157556448
+      Skelaton_16: 8562526740896593218
+      Skelaton_17: 7248241600080272608
+      Skelaton_18: -949091305457470088
+      Skelaton_19: 2914662476571595464
+      Skelaton_2: -6693403659709016386
+      Skelaton_20: 4955407825558028987
+      Skelaton_21: -9104675428199400960
+      Skelaton_22: -1648936782079663185
+      Skelaton_23: -7584838523780671342
+      Skelaton_24: -5346801211972367700
+      Skelaton_25: -8509794214818645920
+      Skelaton_26: -4134684431491646695
+      Skelaton_27: 529509975616668075
+      Skelaton_28: 2980933680164002132
+      Skelaton_29: -3824489848167893384
+      Skelaton_3: -8642311144997771221
+      Skelaton_30: -9191357796816677715
+      Skelaton_31: -2189113717055927130
+      Skelaton_32: -5829687469296311898
+      Skelaton_33: -7082295678828541988
+      Skelaton_34: 3085666986840521457
+      Skelaton_35: -7117341139126204763
+      Skelaton_4: -4379941105677418225
+      Skelaton_5: -5097567095639680537
+      Skelaton_6: -9005688649926064200
+      Skelaton_7: 9163435794985955123
+      Skelaton_8: 3073881200314456859
+      Skelaton_9: 8887497816294287640
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
