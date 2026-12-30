@@ -13,6 +13,120 @@ public class InventorySystem : MonoBehaviour
 
     // Event แจ้งเตือนเมื่อ Inventory เปลี่ยนแปลง
     public event Action OnInventoryChanged;
+    public void NotifyInventoryChanged()
+    {
+        OnInventoryChanged?.Invoke();
+    }
+    public void TakeHalfItem(int slotIndex)
+    {
+        if (slotIndex < 0 || slotIndex >= slots.Length)
+            return;
+
+        InventorySlot slot = slots[slotIndex];
+
+        if (slot.IsEmpty)
+            return;
+
+        int halfAmount = (slot.amount + 1) / 2;
+
+        slot.amount -= halfAmount;
+
+        if (slot.amount <= 0)
+        {
+            slot.item = null;
+            slot.amount = 0;
+        }
+
+        OnInventoryChanged?.Invoke();
+    }
+    public void PlaceCursorItem(
+    int targetIndex,
+    ref ItemData cursorItem,
+    ref int cursorAmount,
+    bool placeOne)
+    {
+        if (targetIndex < 0 || targetIndex >= slots.Length)
+            return;
+
+        if (cursorItem == null || cursorAmount <= 0)
+            return;
+
+        InventorySlot target = slots[targetIndex];
+
+        // ช่องว่าง: วางไอเทมลงไป
+        if (target.IsEmpty)
+        {
+            int amountToPlace = placeOne ? 1 : cursorAmount;
+
+            target.item = cursorItem;
+            target.amount = amountToPlace;
+
+            cursorAmount -= amountToPlace;
+        }
+        // ไอเทมชนิดเดียวกัน: รวมกอง
+        else if (target.item == cursorItem)
+        {
+            int space = target.item.maxStack - target.amount;
+
+            if (space <= 0)
+                return;
+
+            int amountToPlace = placeOne
+                ? 1
+                : Mathf.Min(cursorAmount, space);
+
+            amountToPlace = Mathf.Min(amountToPlace, space);
+
+            target.amount += amountToPlace;
+            cursorAmount -= amountToPlace;
+        }
+        // ไอเทมต่างชนิด: สลับกอง เฉพาะคลิกซ้าย
+        else
+        {
+            if (placeOne)
+                return;
+
+            ItemData tempItem = target.item;
+            int tempAmount = target.amount;
+
+            target.item = cursorItem;
+            target.amount = cursorAmount;
+
+            cursorItem = tempItem;
+            cursorAmount = tempAmount;
+        }
+
+        // ถ้าวางหมดแล้ว ให้ล้าง Cursor
+        if (cursorAmount <= 0)
+        {
+            cursorItem = null;
+            cursorAmount = 0;
+        }
+
+        OnInventoryChanged?.Invoke();
+    }
+    public void TakeItem(int slotIndex, int amount)
+    {
+        if (slotIndex < 0 || slotIndex >= slots.Length)
+            return;
+
+        InventorySlot slot = slots[slotIndex];
+
+        if (slot.IsEmpty || amount <= 0)
+            return;
+
+        int takeAmount = Mathf.Min(amount, slot.amount);
+
+        slot.amount -= takeAmount;
+
+        if (slot.amount <= 0)
+        {
+            slot.item = null;
+            slot.amount = 0;
+        }
+
+        OnInventoryChanged?.Invoke();
+    }
     public void MoveOrMergeItems(int sourceIndex, int targetIndex, bool splitHalf)
     {
         if (sourceIndex < 0 || targetIndex < 0 ||
