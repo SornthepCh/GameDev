@@ -5,6 +5,8 @@ using System.Collections.Generic;
 using UnityEngine.EventSystems;
 public class InventoryUI : MonoBehaviour
 {
+    [Header("Inventory Panel")]
+    [SerializeField] private GameObject inventoryPanel;
     [Header("References")]
     [SerializeField] private InventorySystem inventory;
     [SerializeField] private Transform inventoryGrid;
@@ -29,6 +31,8 @@ public class InventoryUI : MonoBehaviour
     new Dictionary<int, int>();
     private int leftStartAmount;
     public bool HasCursorItem => cursorItem != null && cursorAmount > 0;
+    public bool IsInventoryOpen =>
+    inventoryPanel != null && inventoryPanel.activeSelf;
     private bool pendingCollectClick;
     private int pendingCollectSlot = -1;
     private ItemData pendingCollectItem;
@@ -234,6 +238,18 @@ public class InventoryUI : MonoBehaviour
     }
     private void Update()
     {
+        // กด Tab เพื่อเปิดหรือปิดกระเป๋า
+        if (Input.GetKeyDown(KeyCode.Tab))
+        {
+            ToggleInventory();
+        }
+
+        // กด Esc เพื่อปิดกระเป๋าเท่านั้น
+        if (Input.GetKeyDown(KeyCode.Escape) && IsInventoryOpen)
+        {
+            SetInventoryOpen(false);
+        }
+
         // ตรวจสอบว่าคลิกครั้งแรกหมดเวลารอแล้วหรือยัง
         if (pendingCollectClick &&
             Time.unscaledTime - pendingCollectTime > DoubleClickTime)
@@ -249,6 +265,18 @@ public class InventoryUI : MonoBehaviour
         {
             dragIcon.transform.position = Input.mousePosition;
         }
+    }
+    public void ToggleInventory()
+    {
+        SetInventoryOpen(!IsInventoryOpen);
+    }
+
+    public void SetInventoryOpen(bool isOpen)
+    {
+        if (inventoryPanel == null)
+            return;
+
+        inventoryPanel.SetActive(isOpen);
     }
     private void UpdateCursorIcon()
     {
@@ -511,6 +539,7 @@ public class InventoryUI : MonoBehaviour
     {
         CreateSlots();
         RefreshInventory();
+        inventoryPanel.SetActive(false);
     }
 
     private void CreateSlots()

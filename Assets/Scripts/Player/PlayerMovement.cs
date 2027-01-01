@@ -15,6 +15,9 @@ public class PlayerMovement : MonoBehaviour
     public float attackCooldown = 0.4f;
     public float attackAnimationDuration = 0.4f;
 
+    [Header("Inventory")]
+    [SerializeField] private InventoryUI inventoryUI;
+
     private Rigidbody2D rb;
     private Animator animator;
     private Camera mainCamera;
@@ -77,6 +80,10 @@ public class PlayerMovement : MonoBehaviour
 
     void Attack()
     {
+        // ห้ามโจมตีขณะเปิดกระเป๋า
+        if (inventoryUI != null && inventoryUI.IsInventoryOpen)
+            return;
+
         // ตรวจสอบ Cooldown
         if (Time.time < nextAttackTime)
             return;
@@ -128,6 +135,7 @@ public class PlayerMovement : MonoBehaviour
         attackEndTime = Time.time + attackAnimationDuration;
         nextAttackTime = Time.time + attackCooldown;
     }
+
     void DealDamage(Vector2 attackDirection)
     {
         Vector2 hitboxCenter =
